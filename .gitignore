@@ -216,3 +216,34 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyTorch
+*.pth
+*.pt
+
+# Dataset
+datasets/
+
+# Logs
+runs/
+logs/
+
+# VS Code
+.vscode/
+
+# Outputs
+outputs/
+
+# Checkpoints
+checkpoints/
